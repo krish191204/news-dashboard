@@ -1,0 +1,43 @@
+{
+  "accounts": [
+    { "id": "44196397", "handle": "BBCBreaking", "name": "BBC Breaking News" },
+    { "id": "428333", "handle": "Reuters", "name": "Reuters" },
+    { "id": "34713362", "handle": "WSJ", "name": "The Wall Street Journal" },
+    { "id": "759251", "handle": "CNN", "name": "CNN" },
+    { "id": "902334941008539648", "handle": "QuickTake", "name": "Bloomberg Quicktake" }
+  ],
+  "rss": [
+    {
+      "handle": "BBCNews",
+      "name": "BBC News",
+      "url": "http://feeds.bbci.co.uk/news/rss.xml"
+    },
+    {
+      "handle": "ReutersWorld",
+      "name": "Reuters World",
+      "url": "https://feeds.reuters.com/Reuters/worldNews"
+    },
+    {
+      "handle": "APNews",
+      "name": "AP News",
+      "url": "https://feeds.apnews.com/rss/apf-topnews"
+    },
+    {
+      "handle": "NPR",
+      "name": "NPR",
+      "url": "https://feeds.npr.org/1001/rss.xml"
+    },
+    {
+      "handle": "GuardianWorld",
+      "name": "The Guardian World",
+      "url": "https://www.theguardian.com/world/rss"
+    },
+    {
+      "handle": "ArsTechnica",
+      "name": "Ars Technica",
+      "url": "https://feeds.arstechnica.com/arstechnica/index"
+    }
+  ],
+  "intervalMinutes": 30,
+  "maxResults": 10
+}

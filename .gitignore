@@ -1,0 +1,9 @@
+# Local Claude Code settings (per-machine, never commit)
+.claude/
+
+# OS / editor
+.DS_Store
+*.pem
+.vscode/
+.idea/
+Thumbs.db
